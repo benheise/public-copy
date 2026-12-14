@@ -1,6 +1,11 @@
 # public-copy
 
-Public copies of Ben Heise's tools, as zip archives.
+Public copies of Ben Heise's tools, as zip archives, and of public datasets they use.
+
+| Folder or file | What |
+|---|---|
+| `Outcrop-main-113b254.zip` | Outcrop's release tree (below) |
+| [`iptoasn/`](iptoasn/) | The iptoasn.com IP-to-ASN and IP-to-country database (public domain, PDDL v1.0), data of 2026-11-01 |
 
 ## Outcrop
 
